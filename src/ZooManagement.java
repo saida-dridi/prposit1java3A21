@@ -1,14 +1,12 @@
 import java.util.Scanner;
+public  class ZooManagement {
 
-public class ZooManagement {
-
-        int nbrCages=20;
-        String zooName=" my zoo";
-
-    public String toString() {
-        return "ZooManagement : { zooName = " +zooName+ " ; nbrCages = " + nbrCages + " } " ;
+    int nbrCages =20;
+    String zooName="My zoo";
+    public String toString(){
+        return "Zoo Management : [ zoo Name: "
+                + zooName + ", nbrCages: " + nbrCages + " ]";
     }
+
+
 }
-
-
-

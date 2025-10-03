@@ -3,35 +3,44 @@ import java.util.Scanner;
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
-        public static void main(String[] args) {
-            /* ZooManagement ZooManagement = new ZooManagement();
-            Scanner input = new Scanner(System.in);
-            System.out.println("nbrCages: ");
-            ZooManagement.nbrCages = input.nextInt();
-            System.out.println("zooName: ");
-            ZooManagement.zooName = input.next();
-            System.out.println(ZooManagement.zooName + " Comport " + ZooManagement.nbrCages + " cages ");
-            System.out.println(ZooManagement);*/
+    public static void main(String[] args) {
+  /*      ZooManagement zooManagement = new ZooManagement();
+        Scanner input = new Scanner(System.in);
+        System.out.println("nbrCages: " );
+       zooManagement.nbrCages=input.nextInt();
+        System.out.println("zooName: " );
+      zooManagement.  zooName=input.next();
+        System.out.println(zooManagement.zooName+" comporte "+zooManagement.nbrCages+" Cages");
 
-            Animal animal = new Animal();
-            animal.family="chien";
-            animal.name="loulou";
-            animal.age=2;
-            animal.isMammal=true;
+      System.out.println(zooManagement);*/
+        Animal animal = new Animal();
+        animal.family="Chien";
+        animal.name="lalou";
+        animal.age=1;
+        animal.isMammal=true;
+        System.out.println(animal);
+        Zoo zoo = new Zoo();
+        zoo.name = "frigya";
+        zoo.city ="nfidha";
+        System.out.println(zoo);
 
-            System.out.println(animal);
-
-            Zoo zoo = new Zoo();
-            zoo.name="frigia";
-            zoo.city="bouficha";
-            zoo.nbrCages=700;
-
-            System.out.println(zoo);
-        }
-
-        Animal animal2 = new Animal(family:"chat", name:"michou", isMammal:"true");
+        Animal animal2 = new Animal("Chat","michou",1,true);
         System.out.println(animal2);
-
-        Zoo Zoo2 =new Zoo( name:"belvedre",  city="sousse",  nbrCages="300" );
+        Zoo zoo2 = new Zoo("My Zoo","tunisia");
         System.out.println(zoo2);
+        System.out.println(zoo2.addAnimal(animal));
+        System.out.println(zoo2.addAnimal(animal));
+        System.out.println(zoo2.addAnimal(animal)
+
+        );
+        System.out.println(zoo.addAnimal(animal2));
+        System.out.println(zoo.addAnimal(animal2));
+        System.out.println(zoo.addAnimal(animal2));
+        zoo.afficherZoo();
+        System.out.println(zoo.chercherAnimal(animal2));
+        System.out.println(zoo.removeAnimal(animal));
+        System.out.println(zoo.isZooFull());
+        System.out.println(zoo.isZooFull1());
+        System.out.println(Zoo.comparerZoo(zoo, zoo2));
+    }
 }
